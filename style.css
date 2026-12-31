@@ -1,0 +1,30 @@
+:root { --fg: #1d1d1f; --muted: #5f6368; --accent: #9146ff; --bg: #ffffff; --card: #f6f6f8; --line: #e3e3e8; }
+@media (prefers-color-scheme: dark) {
+  :root { --fg: #ececf1; --muted: #a0a0ab; --accent: #b388ff; --bg: #121214; --card: #1c1c20; --line: #2c2c33; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--fg); background: var(--bg); }
+header, main, footer { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 28px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+header .brand { font-weight: 700; font-size: 19px; color: var(--fg); text-decoration: none; }
+header .brand span { color: var(--accent); }
+nav a { color: var(--muted); text-decoration: none; margin-left: 16px; font-size: 15px; }
+nav a:hover, nav a[aria-current="page"] { color: var(--fg); }
+main { padding-top: 24px; padding-bottom: 40px; }
+h1 { font-size: 34px; line-height: 1.2; margin: 24px 0 8px; }
+h2 { font-size: 22px; margin: 36px 0 8px; }
+h3 { font-size: 18px; margin: 24px 0 4px; }
+p.lead { font-size: 19px; color: var(--muted); margin-top: 0; }
+a { color: var(--accent); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; margin: 16px 0; }
+.steps { counter-reset: s; list-style: none; padding: 0; }
+.steps li { counter-increment: s; position: relative; padding-left: 44px; margin: 14px 0; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 700; display: grid; place-items: center; font-size: 15px; }
+table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 15px; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--card); }
+code { font-size: 14px; background: var(--card); padding: 1px 5px; border-radius: 4px; }
+.muted { color: var(--muted); font-size: 15px; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 40px 0; }
+footer { border-top: 1px solid var(--line); padding: 20px; color: var(--muted); font-size: 14px; }
+footer a { color: var(--muted); margin-right: 14px; }

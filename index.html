@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Twitch Highlight Clipper</title>
+  <meta name="description" content="Twitch Highlight Clipper detects highlight moments in Twitch live streams and publishes them as vertical YouTube Shorts on the operator's own channels.">
+  <!-- GOOGLE_SITE_VERIFICATION -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="./">Twitch <span>Highlight</span> Clipper</a>
+  <nav><a href="./" aria-current="page">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+</header>
+<main>
+  <h1>Twitch Highlight Clipper</h1>
+  <p class="lead">A self-hosted tool that turns the best moments of Twitch live streams into vertical YouTube Shorts and publishes them on the operator's own YouTube channels.</p>
+
+  <h2>What the app does</h2>
+  <ol class="steps">
+    <li><strong>Watches Twitch chat and streams.</strong> The app reads the public chat of selected Twitch channels and keeps a short rolling buffer of the live stream.</li>
+    <li><strong>Detects highlights.</strong> When the chat suddenly "explodes" (a sharp rise in messages and reactions), the last seconds of the stream are saved as a clip.</li>
+    <li><strong>Creates a vertical Short.</strong> The clip is converted to 9:16, optionally with a chat overlay, subtitles and a title.</li>
+    <li><strong>Publishes to YouTube.</strong> After review, the Short is uploaded to the operator's own YouTube channel through the YouTube Data API, including title, description, captions and thumbnail.</li>
+    <li><strong>Learns from performance.</strong> YouTube Analytics data of the operator's own channels (views, watch time, subscribers, estimated revenue) is shown in a local dashboard and used to improve which moments are clipped.</li>
+  </ol>
+
+  <h2>Who uses it</h2>
+  <p>Twitch Highlight Clipper is a private tool. It runs on the operator's own computer and is used only to manage the operator's own YouTube channels. It is not offered as a public service, and no other users sign in to it.</p>
+
+  <h2>Google and YouTube data</h2>
+  <div class="card">
+    <p>The app uses <strong>YouTube API Services</strong>. Signing in with Google lets the app upload videos to, and read statistics of, the YouTube channel you choose. Tokens and data stay on the operator's computer and are never sold or shared. Details: <a href="privacy.html">Privacy Policy</a>.</p>
+    <p class="muted">By using the app you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. You can revoke access at any time on the <a href="https://myaccount.google.com/permissions">Google security settings page</a>.</p>
+  </div>
+
+  <h2>Contact</h2>
+  <p>Questions or data requests: <a href="mailto:lf.clips1@gmail.com">lf.clips1@gmail.com</a></p>
+
+  <hr>
+  <h2 lang="de">Kurz auf Deutsch</h2>
+  <p lang="de">Twitch Highlight Clipper ist ein privates, selbst betriebenes Werkzeug: Es erkennt Höhepunkte in Twitch-Livestreams anhand des Chats, schneidet sie zu vertikalen Clips und lädt sie als YouTube Shorts auf die eigenen Kanäle des Betreibers hoch. Alle Daten bleiben auf dem Rechner des Betreibers. Mehr dazu in der <a href="privacy.html#de">Datenschutzerklärung</a>.</p>
+</main>
+<footer>
+  <a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><span>© 2027 Twitch Highlight Clipper</span>
+</footer>
+</body>
+</html>
